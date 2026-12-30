@@ -19,7 +19,7 @@ export default function PMProcessSection() {
       subtitle: 'Problem Framing & PRD',
       icon: Target,
       description: 'Transform raw qualitative observations into structured problem statements, clear user personas, target metrics, and high-impact PRDs.',
-      artifacts: ['PRD Writing', 'User Story Mapping', 'Translation-Execution Gap', 'Core Value Props'],
+      artifacts: ['PRD Writing', 'User Story Mapping', 'Transcription-to-Execution Gap', 'Core Value Props'],
     },
     {
       id: 'prioritize',
@@ -35,15 +35,15 @@ export default function PMProcessSection() {
       subtitle: 'AI Workflows & Agile Execution',
       icon: Cpu,
       description: 'Collaborate with engineering teams to integrate OpenAI/Gemini APIs, Make.com/n8n automated webhooks, and iterative product sprints.',
-      artifacts: ['OpenAI + Gemini Pipeline', 'Make.com Webhooks', 'Sprint Backlog', 'Clickable Prototypes'],
+      artifacts: ['OpenAI + Gemini Pipeline', 'Make.com / n8n Webhooks', 'Sprint Backlog', 'Clickable Prototypes'],
     },
     {
       id: 'measure',
       title: '5. Measure',
       subtitle: 'Metrics & Performance Analytics',
       icon: BarChart2,
-      description: 'Track quantitative activation rates, feature retention, and conversion funnels to evaluate whether product hypotheses achieved target outcomes.',
-      artifacts: ['Commitment Resolution Rate', 'Funnel Analytics', 'A/B Test Results', 'Retention Metrics'],
+      description: 'Track quantitative activation rates, feature retention, KPI frameworks, and guardrail metrics to evaluate whether product hypotheses achieved target outcomes.',
+      artifacts: ['KPI Frameworks', 'Commitment Resolution Rate', 'Guardrail Metrics', 'Funnel Analytics'],
     },
     {
       id: 'iterate',

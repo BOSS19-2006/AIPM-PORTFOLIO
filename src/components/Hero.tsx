@@ -73,7 +73,7 @@ export default function Hero({ canvasRef, currentFrameIndex, totalFrames, onNavi
           {/* CTA Buttons (Requirement #01 & #17) */}
           <div className="flex flex-wrap items-center gap-4 pt-2">
             <button
-              onClick={() => onNavigate('decision-engine')}
+              onClick={() => onNavigate('projects')}
               className="btn-orange-gradient px-6 py-3.5 rounded-full text-sm font-bold flex items-center gap-2 group transition-all duration-300 active:scale-95"
             >
               Explore My Work

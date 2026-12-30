@@ -223,8 +223,11 @@ export default function App() {
   // Navigate to section with Lenis smooth scroll
   const handleNavigate = (sectionId: string) => {
     const el = document.getElementById(sectionId);
-    if (el && lenisRef.current) {
+    if (!el) return;
+    if (lenisRef.current) {
       lenisRef.current.scrollTo(el, { duration: 1.2 });
+    } else {
+      el.scrollIntoView({ behavior: 'smooth' });
     }
   };
 

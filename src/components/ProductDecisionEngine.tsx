@@ -254,6 +254,32 @@ export default function ProductDecisionEngine() {
                   <span className="text-xs text-slate-300 block font-light mt-0.5">n8n Workflows, Slack & SendGrid Bots</span>
                 </div>
               </div>
+
+              {/* Core Product & Engineering Breakdown */}
+              <div className="pt-2 border-t border-white/10 space-y-2.5">
+                <h4 className="text-sm font-bold text-white flex items-center gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-orange-400" />
+                  Core Solution & Execution Highlights
+                </h4>
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-slate-300 font-light leading-relaxed">
+                  <li className="flex items-start gap-2">
+                    <span className="text-orange-400 font-bold">•</span>
+                    <span>Diagnosed the gap between post-meeting transcription and task ownership across knowledge workers through qualitative discovery and workflow analysis.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-orange-400 font-bold">•</span>
+                    <span>Specced a connected solution combining <strong className="text-white">automated smart nudges, multi-tool synchronization</strong>, and <strong className="text-white">commitment lifecycle tracking</strong>; authored a comprehensive <strong className="text-white">PRD</strong> and prioritized via <strong className="text-orange-400">RICE</strong>.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-orange-400 font-bold">•</span>
+                    <span>Established success metrics targeting an improvement in meeting commitment resolution from <strong className="text-orange-400">28% to 45% (+17 percentage points)</strong> based on asynchronous workplace benchmarks.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-orange-400 font-bold">•</span>
+                    <span>Engineered functional end-to-end automation workflows using <strong className="text-white">Make.com / n8n webhooks</strong> integrated with collaborative task managers.</span>
+                  </li>
+                </ul>
+              </div>
             </div>
 
             {/* Trade-off Decision Workspace Grid */}
