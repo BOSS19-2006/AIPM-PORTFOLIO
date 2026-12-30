@@ -6,12 +6,12 @@ export default function ExperienceSection() {
     {
       role: 'Marketing Team Member',
       company: 'Entrepreneurship Cell, IES IPS Academy',
-      period: 'Mar 2025 – Present',
+      period: '2025 – present',
       location: 'Indore, India',
       highlights: [
-        'Orchestrated cross-functional execution for 3 flagship entrepreneurship events, aligning marketing, outreach, and logistics to achieve a 40% increase in qualified student participation.',
-        'Standardized cross-functional communication and approval workflows across 3 internal teams, reducing project coordination time by 30%.',
-        'Formulated targeted digital distribution and partner acquisition campaigns, resulting in a 55% increase in event attendance.',
+        'Coordinated cross-functional execution across marketing, outreach, and operations for 3 entrepreneurship events, contributing to a 40% increase in student engagement.',
+        'Standardized communication and approval workflows across 3 internal teams, reducing event coordination time by 30%.',
+        'Developed data-informed promotional and partnership campaigns, contributing to a 55% increase in event attendance through targeted digital outreach.',
       ]
     }
   ];

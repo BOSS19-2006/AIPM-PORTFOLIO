@@ -55,7 +55,7 @@ export default function Hero({ canvasRef, currentFrameIndex, totalFrames, onNavi
 
           {/* Summary Paragraph */}
           <p className="text-slate-300 text-base sm:text-lg max-w-xl leading-relaxed font-light">
-            Computer Science undergraduate specializing in Product Management and AI-first product development. Proven experience translating ambiguous customer pain points into structured PRDs, prioritized feature backlogs (RICE), interactive prototypes, and measurable KPI frameworks.
+            Computer Science undergraduate focused on Product Management, enterprise software, and AI-driven product development. Experienced in translating customer and workflow problems into structured product requirements, PRDs, prioritized feature backlogs, and interactive prototypes.
           </p>
 
           {/* Certifications Badges */}

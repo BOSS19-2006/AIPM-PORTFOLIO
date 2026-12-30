@@ -264,19 +264,19 @@ export default function ProductDecisionEngine() {
                 <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-slate-300 font-light leading-relaxed">
                   <li className="flex items-start gap-2">
                     <span className="text-orange-400 font-bold">•</span>
-                    <span>Diagnosed the gap between post-meeting transcription and task ownership across knowledge workers through qualitative discovery and workflow analysis.</span>
+                    <span>Analyzed post-meeting workflows across knowledge-worker collaboration loops to identify <strong className="text-white">3 core execution gaps</strong> between AI-generated meeting insights and task ownership.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-orange-400 font-bold">•</span>
-                    <span>Specced a connected solution combining <strong className="text-white">automated smart nudges, multi-tool synchronization</strong>, and <strong className="text-white">commitment lifecycle tracking</strong>; authored a comprehensive <strong className="text-white">PRD</strong> and prioritized via <strong className="text-orange-400">RICE</strong>.</span>
+                    <span>Defined <strong className="text-white">product requirements</strong> across <strong className="text-white">3 connected capabilities</strong>—automated smart nudges, multi-tool synchronization, and <strong className="text-white">commitment lifecycle tracking</strong>; authored a <strong className="text-white">PRD</strong> and prioritized features using <strong className="text-orange-400">RICE</strong>.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-orange-400 font-bold">•</span>
-                    <span>Established success metrics targeting an improvement in meeting commitment resolution from <strong className="text-orange-400">28% to 45% (+17 percentage points)</strong> based on asynchronous workplace benchmarks.</span>
+                    <span>Established success metrics targeting an increase in meeting commitment resolution from <strong className="text-orange-400">28% to 45% (+17 percentage points)</strong>, defining measurable outcomes for the proposed solution.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-orange-400 font-bold">•</span>
-                    <span>Engineered functional end-to-end automation workflows using <strong className="text-white">Make.com / n8n webhooks</strong> integrated with collaborative task managers.</span>
+                    <span>Built end-to-end <strong className="text-white">2-way automation workflows</strong> using <strong className="text-white">Make.com and n8n webhooks</strong> to sync meeting commitments with collaborative task-management tools.</span>
                   </li>
                 </ul>
               </div>
@@ -521,19 +521,23 @@ export default function ProductDecisionEngine() {
                   <ul className="space-y-2 text-xs text-slate-300 font-light leading-relaxed">
                     <li className="flex items-start gap-2">
                       <span className="text-orange-400 font-bold">•</span>
-                      <span>Defined product vision and prioritized user journeys for an AI-powered SME enablement platform, translating small business customer acquisition barriers into product feature specs.</span>
+                      <span>Identified <strong className="text-white">3 fragmented SME workflow bottlenecks</strong> across business discovery, advertising, and customer engagement, translating them into a <strong className="text-white">0-to-1 product vision</strong> for an integrated growth platform.</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-orange-400 font-bold">•</span>
-                      <span>Architected core end-to-end user flows across merchant onboarding, service marketplace, self-serve ad generation, performance analytics, and in-app wallet transactions.</span>
+                      <span>Conducted <strong className="text-white">market and competitive analysis</strong> across <strong className="text-white">3-level TAM/SAM/SOM</strong> sizing and evaluated tiered monetization opportunities to inform product positioning and roadmap priorities.</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-orange-400 font-bold">•</span>
-                      <span>Conducted feasibility and trade-off assessments for AI-assisted ad copy creation, evaluating model inference cost, user value, and output guardrails.</span>
+                      <span>Defined end-to-end <strong className="text-white">user journeys and product requirements</strong> across <strong className="text-white">4 core modules</strong>: merchant onboarding, marketplace discovery, AI-assisted advertising, and performance analytics.</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-orange-400 font-bold">•</span>
-                      <span>Calculated market sizing (TAM/SAM/SOM of target micro-enterprises), designed a tiered monetization model, and mapped release milestones with accompanying guardrail metrics.</span>
+                      <span>Evaluated AI use cases for automated ad generation across <strong className="text-white">4 trade-off dimensions</strong>—user value, model feasibility, inference cost, and output quality guardrails.</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                      <span className="text-orange-400 font-bold">•</span>
+                      <span>Developed a clickable <strong className="text-white">Lovable</strong> prototype spanning all <strong className="text-white">4 core user journeys</strong>, translating product requirements into interactive workflows to demonstrate the proposed platform experience.</span>
                     </li>
                   </ul>
                 </div>

@@ -7,33 +7,33 @@ export default function SkillsSection() {
       title: 'Product Management',
       icon: Rocket,
       skills: [
-        'Product Discovery', 'User Research', 'Problem Framing', 'PRDs & User Stories',
-        'User Flows', 'Feature Prioritization (RICE)', 'Roadmapping', 'Product Metrics & KPI Definition', 'Stakeholder Communication'
+        'Product Discovery', 'Customer Research', 'Problem Framing', 'Product Requirements & PRD Writing',
+        'User Stories & User Flows', 'Feature Evaluation & RICE Prioritization', 'Product Roadmapping', 'KPI Definition & Product Metrics', 'Stakeholder Communication'
       ]
     },
     {
       title: 'AI Product Management',
       icon: Bot,
       skills: [
-        'AI Product Strategy', 'AI Product Fundamentals', 'AI Use-Case Identification',
-        'Prompt Engineering', 'AI Tool Evaluation', 'AI Workflow Design', 'LLM Evaluation'
+        'AI Use-Case Identification', 'AI Product Strategy', 'AI Workflow Design',
+        'Prompt Engineering', 'AI Tool Evaluation', 'LLM Evaluation'
       ]
     },
     {
       title: 'Business & Analytics',
       icon: BarChart3,
       skills: [
-        'Market Research', 'Competitive Analysis', 'TAM / SAM / SOM Modeling',
-        'Business Models', 'ROI Analysis', 'Data-Informed Decision-Making'
+        'Market Research', 'Competitive Analysis', 'Business Analysis', 'TAM / SAM / SOM',
+        'Business Models', 'Data-Informed Decision-Making'
       ]
     },
   ];
 
-  const technicalSkills = ['Core Java', 'Advanced SQL', 'JavaScript', 'HTML', 'CSS'];
+  const technicalSkills = ['Core Java', 'Advanced SQL', 'JavaScript', 'HTML', 'CSS', 'Git', 'GitHub'];
 
   const tools = [
-    'Amplitude', 'Mixpanel', 'Figma', 'Notion', 'Make.com', 'n8n', 'Replit', 
-    'ChatGPT', 'Claude Code', 'Antigravity', 'Codex', 'Git', 'GitHub'
+    'Make.com', 'n8n', 'ChatGPT', 'Claude Code', 'Antigravity', 'Codex', 'Replit', 'Lovable',
+    'Amplitude', 'Mixpanel', 'Figma', 'Notion'
   ];
 
   const certifications = [

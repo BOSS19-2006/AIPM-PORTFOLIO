@@ -141,67 +141,69 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               </div>
             </div>
 
-            {/* 1. PROFESSIONAL SUMMARY */}
+            {/* 1. SUMMARY */}
             <div className="p-4 rounded-2xl bg-white/5 border border-white/5 space-y-2">
               <h4 className="text-xs font-mono font-bold text-orange-400 uppercase tracking-wider">
-                PROFESSIONAL SUMMARY
+                SUMMARY
               </h4>
               <p className="leading-relaxed font-light text-slate-200 text-xs sm:text-[13px]">
-                Computer Science undergraduate specializing in <strong className="text-white font-medium">Product Management</strong> and <strong className="text-white font-medium">AI-first product development</strong>. Proven experience translating ambiguous customer pain points into structured <strong className="text-white font-medium">PRDs</strong>, prioritized feature backlogs (<strong className="text-orange-400 font-medium">RICE</strong>), interactive prototypes, and measurable <strong className="text-white font-medium">KPI frameworks</strong>. Seeking <strong className="text-orange-400 font-medium">Product Management / APM</strong> internship opportunities.
+                Computer Science undergraduate focused on <strong className="text-white font-medium">Product Management, enterprise software</strong>, and <strong className="text-white font-medium">AI-driven product development</strong>. Experienced in translating customer and workflow problems into structured <strong className="text-white font-medium">product requirements, PRDs</strong>, prioritized feature backlogs, and interactive prototypes. Applied <strong className="text-white font-medium">market research, competitive analysis, RICE prioritization</strong>, and <strong className="text-white font-medium">KPI frameworks</strong> across product projects, with additional experience coordinating cross-functional teams and driving measurable event outcomes. Interested in building technology products that improve business workflows, productivity, and customer experiences.
               </p>
             </div>
 
-            {/* 2. PRODUCT MANAGEMENT PROJECTS */}
+            {/* 2. PROJECTS */}
             <div className="p-4 sm:p-5 rounded-2xl bg-black/40 border border-white/10 space-y-5">
               <h4 className="text-xs font-mono font-bold text-orange-400 uppercase tracking-wider flex items-center gap-1.5">
-                <FolderKanban className="w-4 h-4" /> PRODUCT MANAGEMENT PROJECTS
+                <FolderKanban className="w-4 h-4" /> PROJECTS
               </h4>
 
-              {/* Project 1: Fireflies Capstone */}
+              {/* Project 1: Airtribe | Meeting Commitment Tracking */}
               <div className="space-y-2 border-b border-white/5 pb-4">
                 <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-1">
                   <div>
                     <span className="font-bold text-white text-sm">
-                      Product Management Capstone — Meeting Commitment Tracking
+                      Airtribe | Meeting Commitment Tracking
                     </span>
                     <span className="text-slate-500 mx-1.5 hidden sm:inline">•</span>
-                    <span className="text-xs font-mono text-slate-400">Fireflies.ai | Airtribe</span>
+                    <span className="text-xs font-mono text-slate-400 italic">Make.com, n8n</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <a
-                      href="/assets/Fireflies_AI_Capstone.pdf"
+                      href="https://firefliesaifeatures.architect.space"
                       target="_blank"
                       rel="noreferrer"
                       className="px-2.5 py-1 rounded-lg bg-orange-500/10 hover:bg-orange-500/20 border border-orange-500/20 text-orange-400 font-mono text-[11px] font-semibold flex items-center gap-1"
                     >
-                      <span>VIEW</span>
+                      <span>Live Demo</span>
                       <ExternalLink className="w-3 h-3" />
                     </a>
                   </div>
                 </div>
                 <ul className="space-y-1.5 text-slate-300 list-disc list-inside font-light leading-relaxed">
                   <li>
-                    Diagnosed the gap between post-meeting transcription and task ownership across knowledge workers through qualitative discovery and workflow analysis.
+                    Analyzed post-meeting workflows across knowledge-worker collaboration loops to identify <strong className="text-white font-medium">3 core execution gaps</strong> between AI-generated meeting insights and task ownership.
                   </li>
                   <li>
-                    Specced a connected solution combining <strong className="text-white font-medium">automated smart nudges, multi-tool synchronization</strong>, and <strong className="text-white font-medium">commitment lifecycle tracking</strong>; authored a comprehensive <strong className="text-white font-medium">PRD</strong> and prioritized features using <strong className="text-orange-400 font-medium">RICE</strong>.
+                    Defined <strong className="text-white font-medium">product requirements</strong> across <strong className="text-white font-medium">3 connected capabilities</strong>—automated smart nudges, multi-tool synchronization, and <strong className="text-white font-medium">commitment lifecycle tracking</strong>; authored a <strong className="text-white font-medium">PRD</strong> and prioritized features using <strong className="text-orange-400 font-medium">RICE</strong>.
                   </li>
                   <li>
-                    Established success metrics targeting an improvement in meeting commitment resolution from <strong className="text-orange-400 font-medium">28% to 45% (+17 percentage points)</strong> based on asynchronous workplace benchmarks.
+                    Established success metrics targeting an increase in meeting commitment resolution from <strong className="text-orange-400 font-medium">28% to 45% (+17 percentage points)</strong>, defining measurable outcomes for the proposed solution.
                   </li>
                   <li>
-                    Engineered functional end-to-end automation workflows using <strong className="text-white font-medium">Make.com / n8n webhooks</strong> integrated with collaborative task managers.
+                    Built end-to-end <strong className="text-white font-medium">2-way automation workflows</strong> using <strong className="text-white font-medium">Make.com and n8n</strong> webhooks to sync meeting commitments with collaborative task-management tools.
                   </li>
                 </ul>
               </div>
 
-              {/* Project 2: Adnivio */}
+              {/* Project 2: 0-to-1 Product Discovery & Prototype */}
               <div className="space-y-2">
                 <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-1">
                   <div>
                     <span className="font-bold text-white text-sm">
-                      Adnivio — AI-Powered Growth Platform for SMEs
+                      0-to-1 Product Discovery & Prototype
                     </span>
+                    <span className="text-slate-500 mx-1.5 hidden sm:inline">•</span>
+                    <span className="text-xs font-mono text-slate-400 italic">Lovable</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <a
@@ -210,26 +212,26 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                       rel="noreferrer"
                       className="px-2.5 py-1 rounded-lg bg-orange-500/10 hover:bg-orange-500/20 border border-orange-500/20 text-orange-400 font-mono text-[11px] font-semibold flex items-center gap-1"
                     >
-                      <span>VIEW</span>
+                      <span>Live Demo</span>
                       <ExternalLink className="w-3 h-3" />
                     </a>
                   </div>
                 </div>
-                <p className="text-[11px] text-slate-400 italic">
-                  0-to-1 Product Discovery & Prototype | Independent Venture Case Study
-                </p>
                 <ul className="space-y-1.5 text-slate-300 list-disc list-inside font-light leading-relaxed">
                   <li>
-                    Defined product vision and prioritized user journeys for an <strong className="text-white font-medium">AI-powered SME enablement platform</strong>, translating small business customer acquisition barriers into product feature specs.
+                    Identified <strong className="text-white font-medium">3 fragmented SME workflow bottlenecks</strong> across business discovery, advertising, and customer engagement, translating them into a <strong className="text-white font-medium">0-to-1 product vision</strong> for an integrated growth platform.
                   </li>
                   <li>
-                    Architected core end-to-end user flows across <strong className="text-white font-medium">merchant onboarding, service marketplace, self-serve ad generation, performance analytics</strong>, and <strong className="text-white font-medium">in-app wallet transactions</strong>.
+                    Conducted <strong className="text-white font-medium">market and competitive analysis</strong> across <strong className="text-white font-medium">3-level TAM/SAM/SOM</strong> sizing and evaluated tiered monetization opportunities to inform product positioning and roadmap priorities.
                   </li>
                   <li>
-                    Conducted feasibility and trade-off assessments for AI-assisted ad copy creation, evaluating model inference cost, user value, and output guardrails.
+                    Defined end-to-end <strong className="text-white font-medium">user journeys and product requirements</strong> across <strong className="text-white font-medium">4 core modules</strong>: merchant onboarding, marketplace discovery, AI-assisted advertising, and performance analytics.
                   </li>
                   <li>
-                    Calculated market sizing (<strong className="text-white font-medium">TAM/SAM/SOM</strong> of target micro-enterprises), designed a tiered monetization model, and mapped release milestones with accompanying guardrail metrics.
+                    Evaluated AI use cases for automated ad generation across <strong className="text-white font-medium">4 trade-off dimensions</strong>—user value, model feasibility, inference cost, and output quality guardrails.
+                  </li>
+                  <li>
+                    Developed a clickable <strong className="text-white font-medium">Lovable</strong> prototype spanning all <strong className="text-white font-medium">4 core user journeys</strong>, translating product requirements into interactive workflows to demonstrate the proposed platform experience.
                   </li>
                 </ul>
               </div>
@@ -242,42 +244,30 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               </h4>
               <div className="space-y-2.5 text-xs">
                 <div>
-                  <span className="font-bold text-white">Product Management: </span>
+                  <span className="font-bold text-white">Product Skills: </span>
                   <span className="text-slate-300 font-light">
-                    Product Discovery, User Research, Problem Framing, PRDs, User Stories, User Flows, Feature Prioritization (RICE), Roadmapping, Product Metrics, KPI Definition, Stakeholder Communication
+                    Product Discovery, Customer Research, Problem Framing, Product Requirements, PRD Writing, User Stories, User Flows, Feature Evaluation, RICE Prioritization, Product Roadmapping, Market Research, Competitive Analysis, Business Analysis, TAM/SAM/SOM, Business Models, KPI Definition, Product Metrics, Data-Informed Decision-Making, Stakeholder Communication
                   </span>
                 </div>
                 <div>
-                  <span className="font-bold text-white">AI Product Management: </span>
+                  <span className="font-bold text-white">Technical Skills: </span>
                   <span className="text-slate-300 font-light">
-                    AI Product Strategy, AI Product Fundamentals, AI Use-Case Identification, Prompt Engineering, AI Tool Evaluation, AI Workflow Design, LLM Evaluation
+                    Core Java, Advanced SQL, JavaScript, HTML, CSS, Git, GitHub
                   </span>
                 </div>
                 <div>
-                  <span className="font-bold text-white">Business & Analytics: </span>
+                  <span className="font-bold text-white">AI Skills / Tools: </span>
                   <span className="text-slate-300 font-light">
-                    Market Research, Competitive Analysis, TAM/SAM/SOM, Business Models, ROI Analysis, Data-Informed Decision-Making
-                  </span>
-                </div>
-                <div>
-                  <span className="font-bold text-white">Technical: </span>
-                  <span className="text-slate-300 font-light">
-                    Core Java, Advanced SQL, JavaScript, HTML, CSS
-                  </span>
-                </div>
-                <div>
-                  <span className="font-bold text-white">Tools & Platforms: </span>
-                  <span className="text-slate-300 font-light">
-                    Amplitude, Mixpanel, Figma, Notion, Make.com, n8n, Replit, ChatGPT, Claude Code, Antigravity, Codex, Git, GitHub
+                    AI Use-Case Identification, AI Product Strategy, AI Workflow Design, Prompt Engineering, AI Tool Evaluation, LLM Evaluation, Make.com, n8n, ChatGPT, Claude Code, Antigravity, Codex, Replit, Lovable, Amplitude, Mixpanel, Figma, Notion
                   </span>
                 </div>
               </div>
             </div>
 
-            {/* 4. EXPERIENCE */}
+            {/* 4. WORK EXPERIENCE */}
             <div className="p-4 sm:p-5 rounded-2xl bg-black/40 border border-white/10 space-y-3">
               <h4 className="text-xs font-mono font-bold text-orange-400 uppercase tracking-wider flex items-center gap-1.5">
-                <Briefcase className="w-4 h-4" /> EXPERIENCE
+                <Briefcase className="w-4 h-4" /> WORK EXPERIENCE
               </h4>
               <div className="space-y-2">
                 <div className="flex flex-col sm:flex-row justify-between sm:items-center border-b border-white/5 pb-2">
@@ -286,17 +276,17 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                       Marketing Team Member <span className="text-slate-500 font-normal">|</span> <span className="text-orange-400 font-semibold">Entrepreneurship Cell, IES IPS Academy</span>
                     </p>
                   </div>
-                  <span className="text-xs font-mono text-slate-400">Mar 2025 – Present</span>
+                  <span className="text-xs font-mono text-slate-400">2025 – present • Indore</span>
                 </div>
                 <ul className="space-y-1.5 text-slate-300 list-disc list-inside font-light leading-relaxed">
                   <li>
-                    Orchestrated cross-functional execution for <strong className="text-white font-medium">3 flagship entrepreneurship events</strong>, aligning marketing, outreach, and logistics to achieve a <strong className="text-orange-400 font-medium">40% increase</strong> in qualified student participation.
+                    Coordinated cross-functional execution across marketing, outreach, and operations for <strong className="text-white font-medium">3 entrepreneurship events</strong>, contributing to a <strong className="text-orange-400 font-medium">40% increase</strong> in student engagement.
                   </li>
                   <li>
-                    Standardized cross-functional communication and approval workflows across 3 internal teams, reducing project coordination time by <strong className="text-white font-medium">30%</strong>.
+                    Standardized communication and approval workflows across <strong className="text-white font-medium">3 internal teams</strong>, reducing event coordination time by <strong className="text-white font-medium">30%</strong>.
                   </li>
                   <li>
-                    Formulated targeted digital distribution and partner acquisition campaigns, resulting in a <strong className="text-orange-400 font-medium">55% increase</strong> in event attendance.
+                    Developed data-informed promotional and partnership campaigns, contributing to a <strong className="text-orange-400 font-medium">55% increase</strong> in event attendance through targeted digital outreach.
                   </li>
                 </ul>
               </div>
@@ -309,12 +299,11 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               </h4>
               <div className="flex flex-col sm:flex-row justify-between sm:items-center">
                 <div>
-                  <p className="font-bold text-white text-sm">IES IPS Academy</p>
-                  <p className="text-xs text-slate-400 italic">B.Tech, Computer Science & Engineering</p>
+                  <p className="font-bold text-white text-sm">B.Tech in Computer Science & Engineering</p>
+                  <p className="text-xs text-slate-400 italic">IES IPS Academy</p>
                 </div>
                 <div className="text-right">
-                  <span className="text-xs font-mono text-slate-300 block">Indore</span>
-                  <span className="text-xs font-mono text-orange-400 font-semibold">2024–2028</span>
+                  <span className="text-xs font-mono text-orange-400 font-semibold">2024 – 2028</span>
                 </div>
               </div>
             </div>
@@ -328,7 +317,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 <div className="p-2.5 rounded-xl bg-white/5 border border-white/5 flex items-center gap-2">
                   <CheckCircle className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
                   <div>
-                    <p className="font-semibold text-white text-[11px]">AI-First Product Management</p>
+                    <p className="font-semibold text-white text-[11px]">AI-First Product Management Certificate</p>
                     <p className="text-[10px] text-slate-400">Airtribe</p>
                   </div>
                 </div>

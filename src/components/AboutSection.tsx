@@ -41,10 +41,10 @@ export default function AboutSection() {
                 Computer Science undergraduate building AI-first products with data-informed precision.
               </h3>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed font-light">
-                I am a Computer Science undergraduate specializing in Product Management and AI-first product development. Proven experience translating ambiguous customer pain points into structured PRDs, prioritized feature backlogs (RICE), interactive prototypes, and measurable KPI frameworks.
+                I am a Computer Science undergraduate focused on Product Management, enterprise software, and AI-driven product development. Experienced in translating customer and workflow problems into structured product requirements, PRDs, prioritized feature backlogs, and interactive prototypes.
               </p>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed font-light">
-                As the creator and product lead of <strong className="text-orange-400 font-semibold">Adnivio</strong> (0-to-1 Product Discovery & Prototype), I defined product vision, mapped core user flows across onboarding, self-serve AI ads, and in-app wallet transactions, and evaluated AI inference cost vs user value. In my capstone project for <strong className="text-orange-400 font-semibold">Fireflies.ai</strong>, I diagnosed commitment execution drop-offs and authored a full PRD targeting resolution improvement from 28% to 45% (+17 percentage points).
+                In my <strong className="text-orange-400 font-semibold">0-to-1 Product Discovery & Prototype</strong> (Adnivio), I identified 3 fragmented SME workflow bottlenecks, conducted 3-level TAM/SAM/SOM sizing, defined user journeys across 4 core modules, and built a clickable Lovable prototype. For <strong className="text-orange-400 font-semibold">Airtribe | Meeting Commitment Tracking</strong>, I identified 3 core execution gaps, authored a PRD prioritized with RICE targeting 28% to 45% (+17 percentage points) resolution, and built 2-way Make.com & n8n webhook workflows.
               </p>
             </div>
 
